@@ -248,8 +248,14 @@ HandlePlay() {
 			Sleep %guiDelay%
 			ControlSend, %ahkControl%, {Blind}{Tab 2}, ahk_pid %PID%
 			Sleep, %settingsDelay%
-			ControlSend, %ahkControl%, {Blind}{Enter 3}, ahk_pid %PID%
+			if (togglePeaceful) {
+			ControlSend, ahk_parent, {Blind}{Enter 2}, ahk_pid %PID%
 			Sleep %settingsDelay%
+            }            
+			else {
+			ControlSend, ahk_parent, {Blind}{Enter 3}, ahk_pid %PID%
+			Sleep %settingsDelay%
+			}
 			tabsToDone := 12
 			if (subVersion >= 10) {
 				tabsToDone := 10

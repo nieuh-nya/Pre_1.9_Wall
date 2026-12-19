@@ -20,6 +20,7 @@ global obsCustomKeyArray := [] ; add keys in quotes separated by commas, the ind
 
 ; Extra inputs
 global switchToEasy := False ; switches difficulty to easy when you play a world (only used for 1.8+, older versions don't default back to normal)
+global togglePeaceful := False ; switches difficulty to peaceful instead of easy (must have switchToEasy enabled)
 global unpauseOnJoin := True ; presses ESC when you play a world
 
 ; Delays
