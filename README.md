@@ -1,3 +1,5 @@
+This is obviously a fork of the nieuh macro (which on its own, isn't fully up to date on github). The original description will follow:
+
 Credits to Specnr for the original wall and FinestPigeon for the first Pre 1.9 version
 
 FRIENDLY REMINDER THAT I'M NOT YOUR TECH SUPPORT GUY, YOU CAN FIGURE IT OUT, DONT MESSAGE ME ABOUT THIS
